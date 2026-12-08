@@ -1,0 +1,28 @@
+# WildFireRisk — runtime dependencies
+# Install with:  pip install -r requirements.txt
+
+# --- Web UI ---
+streamlit
+
+# --- Numerical / data ---
+numpy
+
+# --- Geospatial raster I/O and reprojection ---
+rasterio
+
+# --- Satellite data access (Microsoft Planetary Computer, STAC) ---
+planetary-computer
+requests
+
+# --- Geocoding (place name -> coordinates) ---
+geopy
+
+# --- Figures ---
+matplotlib
+
+# --- Optional: legacy Sentinel Hub downloader (src/data_loader.py) ---
+# Not needed for the main app (which uses Planetary Computer, no API key).
+# Uncomment only if you use the legacy Sentinel Hub path, and provide a
+# .env file with CLIENT_ID / CLIENT_SECRET.
+# sentinelhub
+# python-dotenv
